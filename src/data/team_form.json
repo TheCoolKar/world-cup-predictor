@@ -97,7 +97,7 @@
         "home": false
       }
     ],
-    "fetchedAt": "2026-11-29T17:22:02.846Z"
+    "fetchedAt": "2026-11-30T21:05:43.479Z"
   },
   "France": {
     "apiId": 2,
@@ -197,7 +197,7 @@
         "home": true
       }
     ],
-    "fetchedAt": "2026-11-29T17:21:54.897Z"
+    "fetchedAt": "2026-11-30T21:05:35.957Z"
   },
   "Germany": {
     "apiId": 25,
@@ -297,7 +297,7 @@
         "home": true
       }
     ],
-    "fetchedAt": "2026-11-29T17:21:43.435Z"
+    "fetchedAt": "2026-11-30T21:05:24.338Z"
   },
   "Spain": {
     "apiId": 9,
@@ -397,7 +397,7 @@
         "home": true
       }
     ],
-    "fetchedAt": "2026-11-29T17:21:48.658Z"
+    "fetchedAt": "2026-11-30T21:05:29.462Z"
   },
   "Portugal": {
     "apiId": 27,
@@ -497,7 +497,7 @@
         "home": false
       }
     ],
-    "fetchedAt": "2026-11-29T17:22:03.620Z"
+    "fetchedAt": "2026-11-30T21:05:44.316Z"
   },
   "Netherlands": {
     "apiId": 34,
@@ -597,7 +597,7 @@
         "home": false
       }
     ],
-    "fetchedAt": "2026-11-29T17:21:46.616Z"
+    "fetchedAt": "2026-11-30T21:05:27.477Z"
   },
   "Belgium": {
     "apiId": 1,
@@ -697,7 +697,7 @@
         "home": true
       }
     ],
-    "fetchedAt": "2026-11-29T17:21:51.854Z"
+    "fetchedAt": "2026-11-30T21:05:32.887Z"
   },
   "Croatia": {
     "apiId": 3,
@@ -797,7 +797,7 @@
         "home": true
       }
     ],
-    "fetchedAt": "2026-11-29T17:22:00.331Z"
+    "fetchedAt": "2026-11-30T21:05:40.120Z"
   },
   "Switzerland": {
     "apiId": 15,
@@ -897,7 +897,7 @@
         "home": true
       }
     ],
-    "fetchedAt": "2026-11-29T17:21:31.069Z"
+    "fetchedAt": "2026-11-30T21:05:12.104Z"
   },
   "Austria": {
     "apiId": 44,
@@ -997,7 +997,7 @@
         "home": false
       }
     ],
-    "fetchedAt": "2026-11-29T17:21:59.546Z"
+    "fetchedAt": "2026-11-30T21:05:39.329Z"
   },
   "Scotland": {
     "apiId": 35,
@@ -1097,7 +1097,7 @@
         "home": false
       }
     ],
-    "fetchedAt": "2026-11-29T17:21:36.692Z"
+    "fetchedAt": "2026-11-30T21:05:17.250Z"
   },
   "Sweden": {
     "apiId": 14,
@@ -1197,7 +1197,7 @@
         "home": false
       }
     ],
-    "fetchedAt": "2026-11-29T17:21:45.035Z"
+    "fetchedAt": "2026-11-30T21:05:26.027Z"
   },
   "Czechia": {
     "apiId": 29,
@@ -1297,7 +1297,7 @@
         "home": false
       }
     ],
-    "fetchedAt": "2026-11-29T17:21:30.275Z"
+    "fetchedAt": "2026-11-30T21:05:11.014Z"
   },
   "Bosnia": {
     "apiId": 21,
@@ -1397,7 +1397,7 @@
         "home": true
       }
     ],
-    "fetchedAt": "2026-11-29T17:21:31.931Z"
+    "fetchedAt": "2026-11-30T21:05:12.924Z"
   },
   "Türkiye": {
     "apiId": 777,
@@ -1497,7 +1497,7 @@
         "home": false
       }
     ],
-    "fetchedAt": "2026-11-29T17:21:47.864Z"
+    "fetchedAt": "2026-11-30T21:05:28.719Z"
   },
   "Norway": {
     "apiId": 53,
@@ -1597,7 +1597,7 @@
         "home": false
       }
     ],
-    "fetchedAt": "2026-11-29T17:21:54.217Z"
+    "fetchedAt": "2026-11-30T21:05:35.144Z"
   },
   "Argentina": {
     "apiId": 26,
@@ -1697,7 +1697,7 @@
         "home": true
       }
     ],
-    "fetchedAt": "2026-11-29T17:21:58.246Z"
+    "fetchedAt": "2026-11-30T21:05:38.542Z"
   },
   "Brazil": {
     "apiId": 6,
@@ -1797,7 +1797,7 @@
         "home": false
       }
     ],
-    "fetchedAt": "2026-11-29T17:21:37.503Z"
+    "fetchedAt": "2026-11-30T21:05:18.096Z"
   },
   "Uruguay": {
     "apiId": 32,
@@ -1897,7 +1897,7 @@
         "home": true
       }
     ],
-    "fetchedAt": "2026-11-29T17:21:50.967Z"
+    "fetchedAt": "2026-11-30T21:05:32.081Z"
   },
   "Colombia": {
     "apiId": 8,
@@ -1997,7 +1997,7 @@
         "home": false
       }
     ],
-    "fetchedAt": "2026-11-29T17:21:29.633Z"
+    "fetchedAt": "2026-11-30T21:05:10.081Z"
   },
   "Ecuador": {
     "apiId": 57,
@@ -2097,7 +2097,7 @@
         "home": true
       }
     ],
-    "fetchedAt": "2026-11-29T17:21:42.389Z"
+    "fetchedAt": "2026-11-30T21:05:23.486Z"
   },
   "Paraguay": {
     "apiId": 38,
@@ -2197,7 +2197,7 @@
         "home": false
       }
     ],
-    "fetchedAt": "2026-11-29T17:21:39.375Z"
+    "fetchedAt": "2026-11-30T21:05:20.450Z"
   },
   "Morocco": {
     "apiId": 31,
@@ -2297,7 +2297,7 @@
         "home": false
       }
     ],
-    "fetchedAt": "2026-11-29T17:21:35.112Z"
+    "fetchedAt": "2026-11-30T21:05:15.862Z"
   },
   "Algeria": {
     "apiId": 46,
@@ -2397,7 +2397,7 @@
         "home": false
       }
     ],
-    "fetchedAt": "2026-11-29T17:22:04.372Z"
+    "fetchedAt": "2026-11-30T21:05:45.086Z"
   },
   "Senegal": {
     "apiId": 37,
@@ -2497,7 +2497,7 @@
         "home": false
       }
     ],
-    "fetchedAt": "2026-11-29T17:21:55.581Z"
+    "fetchedAt": "2026-11-30T21:05:36.680Z"
   },
   "Ivory Coast": {
     "apiId": 42,
@@ -2597,7 +2597,7 @@
         "home": false
       }
     ],
-    "fetchedAt": "2026-11-29T17:21:41.551Z"
+    "fetchedAt": "2026-11-30T21:05:22.657Z"
   },
   "Egypt": {
     "apiId": 36,
@@ -2697,7 +2697,7 @@
         "home": false
       }
     ],
-    "fetchedAt": "2026-11-29T17:21:52.555Z"
+    "fetchedAt": "2026-11-30T21:05:33.601Z"
   },
   "Tunisia": {
     "apiId": 49,
@@ -2797,7 +2797,7 @@
         "home": false
       }
     ],
-    "fetchedAt": "2026-11-29T17:21:45.812Z"
+    "fetchedAt": "2026-11-30T21:05:26.720Z"
   },
   "Ghana": {
     "apiId": 22,
@@ -2897,7 +2897,7 @@
         "home": false
       }
     ],
-    "fetchedAt": "2026-11-29T17:22:01.090Z"
+    "fetchedAt": "2026-11-30T21:05:41.170Z"
   },
   "South Africa": {
     "apiId": 181,
@@ -2997,7 +2997,7 @@
         "home": false
       }
     ],
-    "fetchedAt": "2026-11-29T17:21:27.988Z"
+    "fetchedAt": "2026-11-30T21:05:08.633Z"
   },
   "Cape Verde": {
     "apiId": 204,
@@ -3097,7 +3097,7 @@
         "home": false
       }
     ],
-    "fetchedAt": "2026-11-29T17:21:49.342Z"
+    "fetchedAt": "2026-11-30T21:05:30.635Z"
   },
   "DR Congo": {
     "apiId": 164,
@@ -3197,7 +3197,7 @@
         "home": false
       }
     ],
-    "fetchedAt": "2026-11-29T17:21:34.322Z"
+    "fetchedAt": "2026-11-30T21:05:15.170Z"
   },
   "Japan": {
     "apiId": 30,
@@ -3297,7 +3297,7 @@
         "home": true
       }
     ],
-    "fetchedAt": "2026-11-29T17:21:44.215Z"
+    "fetchedAt": "2026-11-30T21:05:25.056Z"
   },
   "South Korea": {
     "apiId": 48,
@@ -3397,7 +3397,7 @@
         "home": false
       }
     ],
-    "fetchedAt": "2026-11-29T17:21:38.214Z"
+    "fetchedAt": "2026-11-30T21:05:18.749Z"
   },
   "Iran": {
     "apiId": 45,
@@ -3489,7 +3489,7 @@
         "home": false
       }
     ],
-    "fetchedAt": "2026-11-29T17:21:53.404Z"
+    "fetchedAt": "2026-11-30T21:05:34.398Z"
   },
   "Saudi Arabia": {
     "apiId": 60,
@@ -3589,7 +3589,7 @@
         "home": true
       }
     ],
-    "fetchedAt": "2026-11-29T17:21:50.156Z"
+    "fetchedAt": "2026-11-30T21:05:31.353Z"
   },
   "Uzbekistan": {
     "apiId": 330,
@@ -3689,7 +3689,7 @@
         "home": false
       }
     ],
-    "fetchedAt": "2026-11-29T17:21:28.755Z"
+    "fetchedAt": "2026-11-30T21:05:09.252Z"
   },
   "Jordan": {
     "apiId": 163,
@@ -3789,7 +3789,7 @@
         "home": true
       }
     ],
-    "fetchedAt": "2026-11-29T17:22:05.160Z"
+    "fetchedAt": "2026-11-30T21:05:45.816Z"
   },
   "Iraq": {
     "apiId": 162,
@@ -3889,7 +3889,7 @@
         "home": true
       }
     ],
-    "fetchedAt": "2026-11-29T17:21:56.273Z"
+    "fetchedAt": "2026-11-30T21:05:37.337Z"
   },
   "Qatar": {
     "apiId": 184,
@@ -3989,7 +3989,7 @@
         "home": true
       }
     ],
-    "fetchedAt": "2026-11-29T17:21:33.557Z"
+    "fetchedAt": "2026-11-30T21:05:14.427Z"
   },
   "Australia": {
     "apiId": 24,
@@ -4089,7 +4089,7 @@
         "home": false
       }
     ],
-    "fetchedAt": "2026-11-29T17:21:40.030Z"
+    "fetchedAt": "2026-11-30T21:05:21.107Z"
   },
   "USA": {
     "apiId": 13,
@@ -4189,7 +4189,7 @@
         "home": true
       }
     ],
-    "fetchedAt": "2026-11-29T17:21:38.583Z"
+    "fetchedAt": "2026-11-30T21:05:19.481Z"
   },
   "Mexico": {
     "apiId": 16,
@@ -4289,7 +4289,7 @@
         "home": true
       }
     ],
-    "fetchedAt": "2026-11-29T17:21:27.610Z"
+    "fetchedAt": "2026-11-30T21:05:07.516Z"
   },
   "Canada": {
     "apiId": 43,
@@ -4389,7 +4389,7 @@
         "home": true
       }
     ],
-    "fetchedAt": "2026-11-29T17:21:32.691Z"
+    "fetchedAt": "2026-11-30T21:05:13.596Z"
   },
   "Panama": {
     "apiId": 130,
@@ -4489,7 +4489,7 @@
         "home": true
       }
     ],
-    "fetchedAt": "2026-11-29T17:22:01.951Z"
+    "fetchedAt": "2026-11-30T21:05:42.726Z"
   },
   "Haiti": {
     "apiId": 274,
@@ -4589,7 +4589,7 @@
         "home": false
       }
     ],
-    "fetchedAt": "2026-11-29T17:21:35.788Z"
+    "fetchedAt": "2026-11-30T21:05:16.567Z"
   },
   "Curaçao": {
     "apiId": 619,
@@ -4689,7 +4689,7 @@
         "home": false
       }
     ],
-    "fetchedAt": "2026-11-29T17:21:40.858Z"
+    "fetchedAt": "2026-11-30T21:05:21.930Z"
   },
   "New Zealand": {
     "apiId": 199,
@@ -4789,6 +4789,6 @@
         "home": true
       }
     ],
-    "fetchedAt": "2026-11-29T17:21:57.126Z"
+    "fetchedAt": "2026-11-30T21:05:37.707Z"
   }
 }
