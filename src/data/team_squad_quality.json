@@ -4,431 +4,431 @@
     "ratedPlayers": 25,
     "marketValueEur": 177152923,
     "squadSize": 26,
-    "formRating": 6.736,
-    "formRatingRaw": 7.155,
-    "strengthIndex": -0.034
+    "formRating": 6.674,
+    "formRatingRaw": 7.277,
+    "strengthIndex": -0.006
   },
   "South Africa": {
     "rating": 7.288,
     "ratedPlayers": 25,
     "marketValueEur": 33924914,
     "squadSize": 26,
-    "formRating": 6.642,
-    "formRatingRaw": 7.272,
-    "strengthIndex": -0.936
+    "formRating": 6.488,
+    "formRatingRaw": 7.127,
+    "strengthIndex": -1.026
   },
   "Uzbekistan": {
     "rating": null,
     "ratedPlayers": 7,
     "marketValueEur": 79116364,
     "squadSize": 26,
-    "formRating": null,
-    "formRatingRaw": null,
-    "strengthIndex": -0.648
+    "formRating": 6.417,
+    "formRatingRaw": 6.885,
+    "strengthIndex": -0.731
   },
   "Colombia": {
     "rating": 7.259,
     "ratedPlayers": 25,
     "marketValueEur": 308378030,
     "squadSize": 26,
-    "formRating": 6.943,
-    "formRatingRaw": 7.199,
-    "strengthIndex": 0.525
+    "formRating": 6.56,
+    "formRatingRaw": 7.159,
+    "strengthIndex": 0.094
   },
   "Czechia": {
     "rating": 7.3,
     "ratedPlayers": 26,
     "marketValueEur": 162241235,
     "squadSize": 26,
-    "formRating": 6.752,
-    "formRatingRaw": 7.204,
-    "strengthIndex": -0.051
+    "formRating": 6.547,
+    "formRatingRaw": 7.138,
+    "strengthIndex": -0.22
   },
   "Switzerland": {
     "rating": 7.024,
     "ratedPlayers": 26,
     "marketValueEur": 347936798,
     "squadSize": 26,
-    "formRating": 6.767,
-    "formRatingRaw": 7.004,
-    "strengthIndex": 0.324
+    "formRating": 6.9,
+    "formRatingRaw": 7.223,
+    "strengthIndex": 0.615
   },
   "Bosnia": {
     "rating": 7.019,
     "ratedPlayers": 23,
     "marketValueEur": 110560458,
     "squadSize": 26,
-    "formRating": 6.424,
-    "formRatingRaw": 6.924,
-    "strengthIndex": -0.707
+    "formRating": 6.601,
+    "formRatingRaw": 7.066,
+    "strengthIndex": -0.325
   },
   "Canada": {
     "rating": 7.009,
     "ratedPlayers": 26,
     "marketValueEur": 186832711,
     "squadSize": 26,
-    "formRating": 6.397,
-    "formRatingRaw": 6.835,
-    "strengthIndex": -0.505
+    "formRating": 6.358,
+    "formRatingRaw": 6.92,
+    "strengthIndex": -0.414
   },
   "Qatar": {
     "rating": null,
     "ratedPlayers": 1,
     "marketValueEur": 13682160,
     "squadSize": 26,
-    "formRating": null,
-    "formRatingRaw": null,
-    "strengthIndex": -2
+    "formRating": 6.371,
+    "formRatingRaw": 7.091,
+    "strengthIndex": -1.605
   },
   "DR Congo": {
     "rating": 6.948,
     "ratedPlayers": 24,
     "marketValueEur": 141869192,
     "squadSize": 26,
-    "formRating": 6.487,
-    "formRatingRaw": 6.917,
-    "strengthIndex": -0.5
+    "formRating": 6.617,
+    "formRatingRaw": 7.076,
+    "strengthIndex": -0.187
   },
   "Morocco": {
     "rating": 7.134,
     "ratedPlayers": 24,
     "marketValueEur": 420909593,
     "squadSize": 26,
-    "formRating": 6.758,
-    "formRatingRaw": 7.108,
-    "strengthIndex": 0.398
+    "formRating": 6.869,
+    "formRatingRaw": 7.148,
+    "strengthIndex": 0.661
   },
   "Haiti": {
     "rating": 6.679,
     "ratedPlayers": 17,
     "marketValueEur": 56902090,
     "squadSize": 26,
-    "formRating": 6.284,
-    "formRatingRaw": 6.744,
-    "strengthIndex": -1.219
+    "formRating": 6.393,
+    "formRatingRaw": 6.957,
+    "strengthIndex": -0.916
   },
   "Scotland": {
     "rating": 7.042,
     "ratedPlayers": 25,
     "marketValueEur": 195010874,
     "squadSize": 26,
-    "formRating": 6.524,
-    "formRatingRaw": 6.992,
-    "strengthIndex": -0.299
+    "formRating": 6.674,
+    "formRatingRaw": 7.219,
+    "strengthIndex": 0.038
   },
   "Brazil": {
     "rating": 7.366,
     "ratedPlayers": 26,
     "marketValueEur": 819747907,
     "squadSize": 26,
-    "formRating": 7.14,
-    "formRatingRaw": 7.273,
-    "strengthIndex": 1.264
+    "formRating": 6.45,
+    "formRatingRaw": 7.17,
+    "strengthIndex": 0.396
   },
   "South Korea": {
     "rating": 7.217,
     "ratedPlayers": 26,
     "marketValueEur": 130710662,
     "squadSize": 26,
-    "formRating": 6.595,
-    "formRatingRaw": 7.043,
-    "strengthIndex": -0.38
+    "formRating": 6.475,
+    "formRatingRaw": 7.102,
+    "strengthIndex": -0.419
   },
   "USA": {
     "rating": 7.253,
     "ratedPlayers": 26,
     "marketValueEur": 361806142,
     "squadSize": 26,
-    "formRating": 6.794,
-    "formRatingRaw": 7.013,
-    "strengthIndex": 0.381
+    "formRating": 6.496,
+    "formRatingRaw": 7.096,
+    "strengthIndex": 0.08
   },
   "Paraguay": {
     "rating": 7.132,
     "ratedPlayers": 26,
     "marketValueEur": 143750750,
     "squadSize": 26,
-    "formRating": 6.762,
-    "formRatingRaw": 7.049,
-    "strengthIndex": -0.093
+    "formRating": 6.483,
+    "formRatingRaw": 7.077,
+    "strengthIndex": -0.364
   },
   "Australia": {
     "rating": 7.146,
     "ratedPlayers": 25,
     "marketValueEur": 69889200,
     "squadSize": 26,
-    "formRating": 6.588,
-    "formRatingRaw": 7.058,
-    "strengthIndex": -0.68
+    "formRating": 6.409,
+    "formRatingRaw": 6.988,
+    "strengthIndex": -0.799
   },
   "Curaçao": {
     "rating": 6.878,
     "ratedPlayers": 23,
     "marketValueEur": 23779429,
     "squadSize": 26,
-    "formRating": 6.258,
-    "formRatingRaw": 6.872,
-    "strengthIndex": -1.661
+    "formRating": 6.238,
+    "formRatingRaw": 6.84,
+    "strengthIndex": -1.531
   },
   "Ivory Coast": {
     "rating": 7.218,
     "ratedPlayers": 25,
     "marketValueEur": 464920382,
     "squadSize": 26,
-    "formRating": 6.859,
-    "formRatingRaw": 7.17,
-    "strengthIndex": 0.592
+    "formRating": 6.711,
+    "formRatingRaw": 7.105,
+    "strengthIndex": 0.49
   },
   "Ecuador": {
     "rating": 7.178,
     "ratedPlayers": 26,
     "marketValueEur": 388421319,
     "squadSize": 26,
-    "formRating": 6.655,
-    "formRatingRaw": 7.073,
-    "strengthIndex": 0.21
+    "formRating": 6.456,
+    "formRatingRaw": 6.964,
+    "strengthIndex": 0.058
   },
   "Germany": {
     "rating": 7.342,
     "ratedPlayers": 26,
     "marketValueEur": 943937481,
     "squadSize": 26,
-    "formRating": 7.185,
-    "formRatingRaw": 7.305,
-    "strengthIndex": 1.395
+    "formRating": 7.182,
+    "formRatingRaw": 7.364,
+    "strengthIndex": 1.462
   },
   "Japan": {
     "rating": 7.124,
     "ratedPlayers": 26,
     "marketValueEur": 263776579,
     "squadSize": 26,
-    "formRating": 6.753,
-    "formRatingRaw": 7.113,
-    "strengthIndex": 0.175
+    "formRating": 6.623,
+    "formRatingRaw": 7.05,
+    "strengthIndex": 0.108
   },
   "Sweden": {
     "rating": 7.087,
     "ratedPlayers": 24,
     "marketValueEur": 459971539,
     "squadSize": 26,
-    "formRating": 6.727,
-    "formRatingRaw": 6.957,
-    "strengthIndex": 0.394
+    "formRating": 6.67,
+    "formRatingRaw": 7.183,
+    "strengthIndex": 0.43
   },
   "Tunisia": {
     "rating": 6.716,
     "ratedPlayers": 17,
     "marketValueEur": 67192628,
     "squadSize": 23,
-    "formRating": 6.42,
-    "formRatingRaw": 6.802,
-    "strengthIndex": -0.944
+    "formRating": 6.324,
+    "formRatingRaw": 6.968,
+    "strengthIndex": -0.933
   },
   "Netherlands": {
     "rating": 7.067,
     "ratedPlayers": 26,
     "marketValueEur": 836725630,
     "squadSize": 26,
-    "formRating": 6.946,
-    "formRatingRaw": 7.004,
-    "strengthIndex": 0.991
+    "formRating": 7.16,
+    "formRatingRaw": 7.383,
+    "strengthIndex": 1.376
   },
   "Türkiye": {
     "rating": 7.271,
     "ratedPlayers": 26,
     "marketValueEur": 472849998,
     "squadSize": 26,
-    "formRating": 6.93,
-    "formRatingRaw": 7.273,
-    "strengthIndex": 0.703
+    "formRating": 6.565,
+    "formRatingRaw": 7.103,
+    "strengthIndex": 0.298
   },
   "Spain": {
     "rating": 7.347,
     "ratedPlayers": 26,
     "marketValueEur": 1265645148,
     "squadSize": 26,
-    "formRating": 7.262,
-    "formRatingRaw": 7.298,
-    "strengthIndex": 1.642
+    "formRating": 7.352,
+    "formRatingRaw": 7.402,
+    "strengthIndex": 1.83
   },
   "Cape Verde": {
     "rating": 6.838,
     "ratedPlayers": 18,
     "marketValueEur": 45095448,
     "squadSize": 26,
-    "formRating": 6.466,
-    "formRatingRaw": 6.984,
-    "strengthIndex": -1.061
+    "formRating": 6.452,
+    "formRatingRaw": 7.049,
+    "strengthIndex": -0.943
   },
   "Saudi Arabia": {
     "rating": 7.196,
     "ratedPlayers": 25,
     "marketValueEur": 27509119,
     "squadSize": 26,
-    "formRating": 6.609,
-    "formRatingRaw": 7.201,
-    "strengthIndex": -1.081
+    "formRating": 6.567,
+    "formRatingRaw": 7.167,
+    "strengthIndex": -1.014
   },
   "Uruguay": {
     "rating": 7.208,
     "ratedPlayers": 26,
     "marketValueEur": 414752325,
     "squadSize": 26,
-    "formRating": 6.88,
-    "formRatingRaw": 7.099,
-    "strengthIndex": 0.569
+    "formRating": 6.595,
+    "formRatingRaw": 7.148,
+    "strengthIndex": 0.279
   },
   "Belgium": {
     "rating": 7.198,
     "ratedPlayers": 26,
     "marketValueEur": 564929943,
     "squadSize": 26,
-    "formRating": 6.916,
-    "formRatingRaw": 7.159,
-    "strengthIndex": 0.765
+    "formRating": 6.867,
+    "formRatingRaw": 7.193,
+    "strengthIndex": 0.793
   },
   "Egypt": {
     "rating": 7.214,
     "ratedPlayers": 22,
     "marketValueEur": 133280784,
     "squadSize": 26,
-    "formRating": 7.165,
-    "formRatingRaw": 7.208,
-    "strengthIndex": 0.46
+    "formRating": 7.185,
+    "formRatingRaw": 7.347,
+    "strengthIndex": 0.561
   },
   "Iran": {
     "rating": 6.863,
     "ratedPlayers": 9,
     "marketValueEur": 24674771,
     "squadSize": 26,
-    "formRating": 6.295,
-    "formRatingRaw": 6.875,
-    "strengthIndex": -1.589
+    "formRating": 6.402,
+    "formRatingRaw": 7.036,
+    "strengthIndex": -1.29
   },
   "Norway": {
     "rating": 7.29,
     "ratedPlayers": 26,
     "marketValueEur": 543591393,
     "squadSize": 26,
-    "formRating": 6.81,
-    "formRatingRaw": 6.995,
-    "strengthIndex": 0.592
+    "formRating": 6.93,
+    "formRatingRaw": 7.397,
+    "strengthIndex": 0.861
   },
   "France": {
     "rating": 7.412,
     "ratedPlayers": 26,
     "marketValueEur": 1433462903,
     "squadSize": 26,
-    "formRating": 7.16,
-    "formRatingRaw": 7.291,
-    "strengthIndex": 1.552
+    "formRating": 7.247,
+    "formRatingRaw": 7.373,
+    "strengthIndex": 1.744
   },
   "Senegal": {
     "rating": 7.114,
     "ratedPlayers": 26,
     "marketValueEur": 511409624,
     "squadSize": 26,
-    "formRating": 6.871,
-    "formRatingRaw": 7.118,
-    "strengthIndex": 0.654
+    "formRating": 6.92,
+    "formRatingRaw": 7.27,
+    "strengthIndex": 0.82
   },
   "Iraq": {
     "rating": 6.77,
     "ratedPlayers": 13,
     "marketValueEur": 20440985,
     "squadSize": 26,
-    "formRating": 6.213,
-    "formRatingRaw": 6.894,
-    "strengthIndex": -1.796
+    "formRating": 6.33,
+    "formRatingRaw": 6.978,
+    "strengthIndex": -1.475
   },
   "New Zealand": {
     "rating": 7.115,
     "ratedPlayers": 25,
     "marketValueEur": 26943993,
     "squadSize": 26,
-    "formRating": 6.466,
-    "formRatingRaw": 7.125,
-    "strengthIndex": -1.299
+    "formRating": 6.25,
+    "formRatingRaw": 6.845,
+    "strengthIndex": -1.458
   },
   "Argentina": {
     "rating": 7.367,
     "ratedPlayers": 26,
     "marketValueEur": 848314011,
     "squadSize": 26,
-    "formRating": 7.102,
-    "formRatingRaw": 7.21,
-    "strengthIndex": 1.224
+    "formRating": 7.029,
+    "formRatingRaw": 7.481,
+    "strengthIndex": 1.203
   },
   "Austria": {
     "rating": 7.169,
     "ratedPlayers": 25,
     "marketValueEur": 225054285,
     "squadSize": 25,
-    "formRating": 6.871,
-    "formRatingRaw": 7.1,
-    "strengthIndex": 0.274
+    "formRating": 6.89,
+    "formRatingRaw": 7.081,
+    "strengthIndex": 0.399
   },
   "Croatia": {
     "rating": 7.184,
     "ratedPlayers": 26,
     "marketValueEur": 348094292,
     "squadSize": 26,
-    "formRating": 6.858,
-    "formRatingRaw": 7.099,
-    "strengthIndex": 0.456
+    "formRating": 6.773,
+    "formRatingRaw": 7.281,
+    "strengthIndex": 0.441
   },
   "Ghana": {
     "rating": 7.053,
     "ratedPlayers": 24,
     "marketValueEur": 224733550,
     "squadSize": 26,
-    "formRating": 6.673,
-    "formRatingRaw": 7.106,
-    "strengthIndex": -0.017
+    "formRating": 6.533,
+    "formRatingRaw": 7.019,
+    "strengthIndex": -0.089
   },
   "Panama": {
     "rating": 6.976,
     "ratedPlayers": 17,
     "marketValueEur": 29517906,
     "squadSize": 26,
-    "formRating": 6.572,
-    "formRatingRaw": 7.078,
-    "strengthIndex": -1.102
+    "formRating": 6.51,
+    "formRatingRaw": 6.929,
+    "strengthIndex": -1.06
   },
   "England": {
     "rating": 7.306,
     "ratedPlayers": 26,
     "marketValueEur": 1405236053,
     "squadSize": 26,
-    "formRating": 7.166,
-    "formRatingRaw": 7.215,
-    "strengthIndex": 1.551
+    "formRating": 7.26,
+    "formRatingRaw": 7.263,
+    "strengthIndex": 1.753
   },
   "Portugal": {
     "rating": 7.489,
     "ratedPlayers": 26,
     "marketValueEur": 962019332,
     "squadSize": 26,
-    "formRating": 7.22,
-    "formRatingRaw": 7.443,
-    "strengthIndex": 1.455
+    "formRating": 7.054,
+    "formRatingRaw": 7.314,
+    "strengthIndex": 1.296
   },
   "Algeria": {
     "rating": 7.184,
     "ratedPlayers": 20,
     "marketValueEur": 252796728,
     "squadSize": 26,
-    "formRating": 6.78,
-    "formRatingRaw": 7.183,
-    "strengthIndex": 0.194
+    "formRating": 6.834,
+    "formRatingRaw": 7.237,
+    "strengthIndex": 0.377
   },
   "Jordan": {
     "rating": null,
     "ratedPlayers": 5,
     "marketValueEur": 13823944,
     "squadSize": 25,
-    "formRating": null,
-    "formRatingRaw": null,
-    "strengthIndex": -1.992
+    "formRating": 6.331,
+    "formRatingRaw": 6.833,
+    "strengthIndex": -1.655
   }
 }
